@@ -1,0 +1,15 @@
+{
+  "name": "study-06",
+  "version": "1.0.0",
+  "description": "8장에서 만든 Supabase 연동 쇼핑 리스트 애플리케이션입니다.",
+  "main": "nexus-test.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}
